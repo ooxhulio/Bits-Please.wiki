@@ -23,8 +23,9 @@ Week 4
 Week 3
 
 Week 2
+I created the project set up using simfony as a php framework. - Xhulio Jamaku
 
 Week 1
-
+I Contacted Iute Credit CEO to get his confirmation about the project. -Xhulio Jamaku
 
 
