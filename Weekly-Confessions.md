@@ -21,8 +21,9 @@ Week 5
 Week 4
 
 Week 3
-I did the first chapter in the Software Requirements specification- Xhina Kamberi
+I did the first and third chapter in the Software Requirements specification- Xhina Kamberi
 I did the second and third chapter in the Software Requirements specification- Armeno Sadiku
+
 Week 2
 I created the project set up using simfony as a php framework. - Xhulio Jamaku
 
