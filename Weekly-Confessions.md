@@ -1,26 +1,26 @@
-## # ## ### Week 14
+## Week 14
 
-## # ## ### Week 13
+## Week 13
 
-## # ## ### Week 12
+## Week 12
 
-## # ## ### Week 11
+## Week 11
 
-## # ## ### Week 10
+## Week 10
 
-## # ## ### Week 9
+## Week 9
 
-## # ## ### Week 8
+##  Week 8
 
-## # ## ### Week 7
+## Week 7
 
-## # ## ### Week 6
+##  Week 6
 
-## # ## ### Week 5
+##  Week 5
 
-## # ## ### Week 4
+## Week 4
 
-## # ## ### Week 3
+##  Week 3
 
 I did the first and third chapter in the Software Requirements specification- Xhina Kamberi
 
