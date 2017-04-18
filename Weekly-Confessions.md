@@ -19,7 +19,7 @@
 ##  Week 5
 
 ## Week 4
-I did the schema for main types of the Users.
+I did the schema for main types of the Users. Xhulio Jamaku
 
 ##  Week 3
 
