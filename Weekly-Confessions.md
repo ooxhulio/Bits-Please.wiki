@@ -19,7 +19,7 @@
 ##  Week 5
 
 ## Week 4
-
+I did the schema for main types of the Users.
 
 ##  Week 3
 
