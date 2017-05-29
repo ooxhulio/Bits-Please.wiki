@@ -6,8 +6,9 @@
 
 ## Week 11
 i draw the state diagrams- xhina 
+I did some updating of the diagrams.- Armeno
 ## Week 10
-
+I did use case diagrams, activity and sequence diagrams. -Armeno
 ## Week 9
 
 ##  Week 8
