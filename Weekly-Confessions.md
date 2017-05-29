@@ -3,9 +3,9 @@
 ## Week 13
 
 ## Week 12
-i draw the state diagram- xhina 
-## Week 11
 
+## Week 11
+i draw the state diagrams- xhina 
 ## Week 10
 
 ## Week 9
