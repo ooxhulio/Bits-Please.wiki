@@ -3,7 +3,7 @@
 ## Week 13
 
 ## Week 12
-
+i draw the state diagram- xhina 
 ## Week 11
 
 ## Week 10
@@ -11,13 +11,13 @@
 ## Week 9
 
 ##  Week 8
-
+I did the use cases- Xhina
 ## Week 7
 
 ##  Week 6
 
 ##  Week 5
-
+I updated the SRS document- Xhina
 ## Week 4
 I did the schema for main types of the Users. Xhulio Jamaku
 
